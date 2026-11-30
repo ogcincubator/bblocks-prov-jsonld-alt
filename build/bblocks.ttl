@@ -2,8 +2,8 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
-@prefix ns1: <http://www.w3.org/ns/oa#> .
-@prefix ns2: <http://www.iana.org/assignments/> .
+@prefix ns1: <http://www.iana.org/assignments/> .
+@prefix ns2: <http://www.w3.org/ns/oa#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix prof: <http://www.w3.org/ns/dx/prof/> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
@@ -21,18 +21,18 @@
     rdfs:label "W3C PROV-JSON" ;
     dct:abstract "The PROV-JSON serialization: a non-normative, flat, statement-oriented JSON encoding of the W3C PROV data model (W3C Member Submission). A profile of the W3C PROV Representation Base."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2026-09-08T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/generateddocs/json-full/ogc-utils/prov/w3c-prov-json/index.json> ],
-        [ dct:format "text/html" ;
+    dct:description [ dct:format "text/html" ;
             rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/bblock/ogc.ogc-utils.prov.w3c-prov-json> ],
         [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/generateddocs/markdown/ogc-utils/prov/w3c-prov-json/index.md> ] ;
+            rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/generateddocs/markdown/ogc-utils/prov/w3c-prov-json/index.md> ],
+        [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/generateddocs/json-full/ogc-utils/prov/w3c-prov-json/index.json> ] ;
     dct:hasFormat <https://ogcincubator.github.io/ogc.ogc-utils.prov.w3c-prov-jsonld>,
         <https://ogcincubator.github.io/ogc.ogc-utils.prov.w3c-prov-n>,
         <https://ogcincubator.github.io/ogc.ogc-utils.prov.w3c-prov-rdf>,
         <https://ogcincubator.github.io/ogc.ogc-utils.prov.w3c-prov-xml> ;
     dct:hasVersion "0.1" ;
-    dct:modified "2026-09-17"^^xsd:date ;
+    dct:modified "2026-09-11"^^xsd:date ;
     dct:source <https://docs.ogc.org/DRAFTS/26-038.html>,
         <https://www.w3.org/submissions/prov-json/> ;
     skos:inScheme <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/> ;
@@ -42,8 +42,8 @@
         "prov",
         "utils" ;
     prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/annotated/ogc-utils/prov/w3c-prov-json/schema.json> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/annotated/ogc-utils/prov/w3c-prov-json/schema.yaml> ;
             prof:hasRole role:schema ],
         [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
@@ -51,8 +51,8 @@
             prof:hasArtifact <https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl> ;
             prof:hasRole role:validation ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/annotated/ogc-utils/prov/w3c-prov-json/schema.yaml> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/annotated/ogc-utils/prov/w3c-prov-json/schema.json> ;
             prof:hasRole role:schema ] ;
     prof:isProfileOf <bblocks://ogc.ogc-utils.prov.w3c-prov-base> ;
     bblocks:dependsOn <bblocks://ogc.ogc-utils.prov.w3c-prov-base> ;
@@ -68,16 +68,16 @@
     dct:created "2026-09-08T00:00:00+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "text/html" ;
             rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/bblock/ogc.ogc-utils.prov.w3c-prov-n> ],
-        [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/generateddocs/json-full/ogc-utils/prov/w3c-prov-n/index.json> ],
         [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/generateddocs/markdown/ogc-utils/prov/w3c-prov-n/index.md> ] ;
+            rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/generateddocs/markdown/ogc-utils/prov/w3c-prov-n/index.md> ],
+        [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/generateddocs/json-full/ogc-utils/prov/w3c-prov-n/index.json> ] ;
     dct:hasFormat <https://ogcincubator.github.io/ogc.ogc-utils.prov.w3c-prov-json>,
         <https://ogcincubator.github.io/ogc.ogc-utils.prov.w3c-prov-jsonld>,
         <https://ogcincubator.github.io/ogc.ogc-utils.prov.w3c-prov-rdf>,
         <https://ogcincubator.github.io/ogc.ogc-utils.prov.w3c-prov-xml> ;
     dct:hasVersion "0.1" ;
-    dct:modified "2026-09-17"^^xsd:date ;
+    dct:modified "2026-09-11"^^xsd:date ;
     dct:source <https://docs.ogc.org/DRAFTS/26-038.html>,
         <https://www.w3.org/TR/prov-n/> ;
     skos:inScheme <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/> ;
@@ -114,7 +114,7 @@
         <https://ogcincubator.github.io/ogc.ogc-utils.prov.w3c-prov-n>,
         <https://ogcincubator.github.io/ogc.ogc-utils.prov.w3c-prov-xml> ;
     dct:hasVersion "0.1" ;
-    dct:modified "2026-09-17"^^xsd:date ;
+    dct:modified "2026-09-11"^^xsd:date ;
     dct:source <https://docs.ogc.org/DRAFTS/26-038.html>,
         <https://www.w3.org/TR/prov-o/> ;
     skos:closeMatch prov:Activity,
@@ -127,15 +127,15 @@
         "rdf",
         "turtle",
         "utils" ;
-    prof:hasResource [ dct:conformsTo shacl: ;
+    prof:hasResource [ dct:conformsTo owl:Ontology ;
+            dct:format "text/turtle" ;
+            prof:hasArtifact <https://www.w3.org/ns/prov-o#> ;
+            prof:hasRole role:specification ],
+        [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.model.cross-domain.prov> ;
             prof:hasArtifact <https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl> ;
-            prof:hasRole role:validation ],
-        [ dct:conformsTo owl:Ontology ;
-            dct:format "text/turtle" ;
-            prof:hasArtifact <https://www.w3.org/ns/prov-o#> ;
-            prof:hasRole role:specification ] ;
+            prof:hasRole role:validation ] ;
     prof:isProfileOf <bblocks://ogc.ogc-utils.prov.w3c-prov-base> ;
     bblocks:dependsOn <bblocks://ogc.ogc-utils.prov.w3c-prov-base> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
@@ -148,18 +148,18 @@
     rdfs:label "W3C PROV-XML" ;
     dct:abstract "The PROV-XML serialization: an XML Schema binding of the W3C PROV data model. A profile of the W3C PROV Representation Base."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2026-09-08T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/html" ;
+    dct:description [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/generateddocs/markdown/ogc-utils/prov/w3c-prov-xml/index.md> ],
+        [ dct:format "text/html" ;
             rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/bblock/ogc.ogc-utils.prov.w3c-prov-xml> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/generateddocs/json-full/ogc-utils/prov/w3c-prov-xml/index.json> ],
-        [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/generateddocs/markdown/ogc-utils/prov/w3c-prov-xml/index.md> ] ;
+            rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/generateddocs/json-full/ogc-utils/prov/w3c-prov-xml/index.json> ] ;
     dct:hasFormat <https://ogcincubator.github.io/ogc.ogc-utils.prov.w3c-prov-json>,
         <https://ogcincubator.github.io/ogc.ogc-utils.prov.w3c-prov-jsonld>,
         <https://ogcincubator.github.io/ogc.ogc-utils.prov.w3c-prov-n>,
         <https://ogcincubator.github.io/ogc.ogc-utils.prov.w3c-prov-rdf> ;
     dct:hasVersion "0.1" ;
-    dct:modified "2026-09-17"^^xsd:date ;
+    dct:modified "2026-09-11"^^xsd:date ;
     dct:source <https://docs.ogc.org/DRAFTS/26-038.html>,
         <https://www.w3.org/TR/prov-xml/> ;
     skos:inScheme <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/> ;
@@ -168,14 +168,14 @@
     dcat:keyword "prov",
         "utils",
         "xml" ;
-    prof:hasResource [ dct:conformsTo shacl: ;
+    prof:hasResource [ dct:format "application/xml" ;
+            prof:hasArtifact <https://www.w3.org/ns/prov.xsd> ;
+            prof:hasRole <https://ogcincubator.github.io/schema> ],
+        [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.model.cross-domain.prov> ;
             prof:hasArtifact <https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl> ;
-            prof:hasRole role:validation ],
-        [ dct:format "application/xml" ;
-            prof:hasArtifact <https://www.w3.org/ns/prov.xsd> ;
-            prof:hasRole <https://ogcincubator.github.io/schema> ] ;
+            prof:hasRole role:validation ] ;
     prof:isProfileOf <bblocks://ogc.ogc-utils.prov.w3c-prov-base> ;
     bblocks:dependsOn <bblocks://ogc.ogc-utils.prov.w3c-prov-base> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
@@ -183,18 +183,18 @@
 
 <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/bblocks.ttl> a prov:Entity ;
     dct:format "text/turtle" ;
-    prov:wasAttributedTo _:N178818b8c2d04103bc61fa3f2498f767 ;
+    prov:wasAttributedTo _:N62ce610209364bec9ecc8b6856b6418d ;
     prov:wasGeneratedBy [ a prov:Activity ;
-            prov:endedAtTime "2026-09-17T15:39:37.594186"^^xsd:dateTime ;
-            prov:startedAtTime "2026-09-17T15:39:37.439220"^^xsd:dateTime ;
+            prov:endedAtTime "2026-11-30T11:33:08.615698"^^xsd:dateTime ;
+            prov:startedAtTime "2026-11-30T11:33:08.284793"^^xsd:dateTime ;
             prov:used [ a prov:Entity ;
                     dct:format "application/json" ;
-                    dct:hasVersion "git:37dd978b82b8824b44ec7c1efbadf78d088cb149" ;
+                    dct:hasVersion "git:660a137419be691469f338f090eaf3d20a91715c" ;
                     rdfs:seeAlso <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/register.json> ],
                 [ a prov:Entity ;
                     dct:format "application/yaml" ;
                     rdfs:seeAlso <file:///src/ogc/bblocks/register-context.yaml> ] ;
-            prov:wasAssociatedWith _:N178818b8c2d04103bc61fa3f2498f767 ] .
+            prov:wasAssociatedWith _:N62ce610209364bec9ecc8b6856b6418d ] .
 
 <https://www.w3.org/TR/prov-dm/> rdfs:label "PROV-DM: The PROV Data Model" .
 
@@ -222,7 +222,7 @@
         [ dct:format "application/json" ;
             rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/generateddocs/json-full/ogc-utils/prov/ogc-prov-chain-forms/index.json> ] ;
     dct:hasVersion "0.1" ;
-    dct:modified "2026-09-17"^^xsd:date ;
+    dct:modified "2026-09-11"^^xsd:date ;
     rdfs:seeAlso <bblocks://ogc.ogc-utils.prov.w3c-prov-jsonld> ;
     skos:inScheme <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/> ;
     skos:prefLabel "OGC PROV Chain: Array ⇄ Object Conversion" ;
@@ -249,16 +249,16 @@
     dct:created "2026-09-08T00:00:00+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "text/markdown" ;
             rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/generateddocs/markdown/ogc-utils/prov/w3c-prov-jsonld/index.md> ],
-        [ dct:format "text/html" ;
-            rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/bblock/ogc.ogc-utils.prov.w3c-prov-jsonld> ],
         [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/generateddocs/json-full/ogc-utils/prov/w3c-prov-jsonld/index.json> ] ;
+            rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/generateddocs/json-full/ogc-utils/prov/w3c-prov-jsonld/index.json> ],
+        [ dct:format "text/html" ;
+            rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/bblock/ogc.ogc-utils.prov.w3c-prov-jsonld> ] ;
     dct:hasFormat <https://ogcincubator.github.io/ogc.ogc-utils.prov.w3c-prov-json>,
         <https://ogcincubator.github.io/ogc.ogc-utils.prov.w3c-prov-n>,
         <https://ogcincubator.github.io/ogc.ogc-utils.prov.w3c-prov-rdf>,
         <https://ogcincubator.github.io/ogc.ogc-utils.prov.w3c-prov-xml> ;
     dct:hasVersion "0.1" ;
-    dct:modified "2026-09-17"^^xsd:date ;
+    dct:modified "2026-09-11"^^xsd:date ;
     dct:source <https://docs.ogc.org/DRAFTS/26-038.html>,
         <https://www.w3.org/submissions/2024/SUBM-prov-jsonld-20240825/> ;
     skos:inScheme <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/> ;
@@ -268,22 +268,22 @@
         "jsonld",
         "prov",
         "utils" ;
-    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/json" ;
-            prof:hasArtifact <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/annotated/ogc-utils/prov/w3c-prov-jsonld/schema.json> ;
-            prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/annotated/ogc-utils/prov/w3c-prov-jsonld/context.jsonld> ;
             prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/annotated/ogc-utils/prov/w3c-prov-jsonld/schema.yaml> ;
+            prof:hasRole role:schema ],
         [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.model.cross-domain.prov> ;
             prof:hasArtifact <https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl> ;
             prof:hasRole role:validation ],
         [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
-            dct:format "application/yaml" ;
-            prof:hasArtifact <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/annotated/ogc-utils/prov/w3c-prov-jsonld/schema.yaml> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/annotated/ogc-utils/prov/w3c-prov-jsonld/schema.json> ;
             prof:hasRole role:schema ] ;
     prof:isProfileOf <bblocks://ogc.ogc-utils.prov>,
         <bblocks://ogc.ogc-utils.prov.w3c-prov-base> ;
@@ -310,12 +310,12 @@
     dct:created "2026-09-08T00:00:00+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "text/html" ;
             rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/bblock/ogc.ogc-utils.prov.w3c-prov-base> ],
-        [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/generateddocs/json-full/ogc-utils/prov/w3c-prov-base/index.json> ],
         [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/generateddocs/markdown/ogc-utils/prov/w3c-prov-base/index.md> ] ;
+            rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/generateddocs/markdown/ogc-utils/prov/w3c-prov-base/index.md> ],
+        [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/generateddocs/json-full/ogc-utils/prov/w3c-prov-base/index.json> ] ;
     dct:hasVersion "0.1" ;
-    dct:modified "2026-09-17"^^xsd:date ;
+    dct:modified "2026-09-11"^^xsd:date ;
     dct:source <https://www.w3.org/TR/prov-dm/>,
         <https://www.w3.org/TR/prov-o/>,
         <https://www.w3.org/TR/prov-overview/> ;
@@ -329,15 +329,15 @@
     dcat:keyword "base",
         "prov",
         "utils" ;
-    prof:hasResource [ dct:conformsTo shacl: ;
+    prof:hasResource [ dct:conformsTo owl:Ontology ;
+            dct:format "text/turtle" ;
+            prof:hasArtifact <https://www.w3.org/ns/prov-o#> ;
+            prof:hasRole role:specification ],
+        [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.model.cross-domain.prov> ;
             prof:hasArtifact <https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl> ;
-            prof:hasRole role:validation ],
-        [ dct:conformsTo owl:Ontology ;
-            dct:format "text/turtle" ;
-            prof:hasArtifact <https://www.w3.org/ns/prov-o#> ;
-            prof:hasRole role:specification ] ;
+            prof:hasRole role:validation ] ;
     bblocks:dependsOn <bblocks://ogc.ogc-utils.prov>,
         <bblocks://ogc.ogc-utils.prov-activity>,
         <bblocks://ogc.ogc-utils.prov-agent>,
@@ -397,7 +397,7 @@ this repository's blocks - it does not change the nature of the relationship. Se
 `ogc.ogc-utils.prov.w3c-prov-base` block's own documentation for how the two relate, and the
 blocks above for the transforms that prove and implement that relationship.
 """^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
-    dct:modified "2026-09-17T15:38:29.746736"^^xsd:dateTime ;
+    dct:modified "2026-11-30T11:32:06.091333"^^xsd:dateTime ;
     owl:imports <https://ogcincubator.github.io/bblock-prov-schema/build/register.json>,
         <https://opengeospatial.github.io/bblocks/register.json> ;
     skos:hasTopConcept <bblocks://ogc.ogc-utils.prov.ogc-prov-chain-forms>,
@@ -410,22 +410,22 @@ blocks above for the transforms that prove and implement that relationship.
     skos:prefLabel "Building Blocks - Alternative representations of the W3C PROV model" ;
     prof:hasResource [ rdfs:label "This Building Blocks Register in RDF Turtle format" ;
             dct:type "text/turtle" ;
-            ns2:relation <http://www.iana.org/assignments/relation/self> ;
-            ns1:hasTarget <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/bblocks.ttl> ],
-        [ rdfs:label "This Building Blocks Register in JSON format" ;
-            dct:type "application/json" ;
-            ns2:relation <http://www.iana.org/assignments/relation/self> ;
-            ns1:hasTarget <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/register.json> ],
+            ns1:relation <http://www.iana.org/assignments/relation/self> ;
+            ns2:hasTarget <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/bblocks.ttl> ],
         [ rdfs:label "This Building Blocks Register in JSON-LD format" ;
             dct:type "application/ld+json" ;
-            ns2:relation <http://www.iana.org/assignments/relation/self> ;
-            ns1:hasTarget <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/bblocks.jsonld> ] ;
+            ns1:relation <http://www.iana.org/assignments/relation/self> ;
+            ns2:hasTarget <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/bblocks.jsonld> ],
+        [ rdfs:label "This Building Blocks Register in JSON format" ;
+            dct:type "application/json" ;
+            ns1:relation <http://www.iana.org/assignments/relation/self> ;
+            ns2:hasTarget <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/register.json> ] ;
     foaf:homepage <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/> ;
     bblocks:hasValidationReport <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/tests/report.html> .
 
-_:N178818b8c2d04103bc61fa3f2498f767 a prov:Agent,
+_:N62ce610209364bec9ecc8b6856b6418d a prov:Agent,
         schema:SoftwareApplication ;
     rdfs:label "OGC-NA tools" ;
-    dct:hasVersion "0.5.34" ;
+    dct:hasVersion "0.6.0" ;
     rdfs:seeAlso <https://github.com/opengeospatial/ogc-na-tools> .
 

@@ -1,5 +1,8 @@
 document
   prefix ex <https://example.org/cwlprov/>
+  prefix rdf <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+  prefix rdfs <http://www.w3.org/2000/01/rdf-schema#>
+  prefix provext <https://openprovenance.org/ns/provext#>
   
   entity(ex:plan/main)
   activity(ex:activity/step1, 2024-01-01T00:00:00+00:00, 2024-01-01T00:01:00+00:00)
@@ -11,8 +14,6 @@ document
   specializationOf(ex:data/output.txt, ex:data/output.txt)
   entity(ex:data/output.txt, [prov:asInBundle='ex:bundle/nested-run'])
   bundle ex:bundle/nested-run
-    prefix ex <https://example.org/cwlprov/>
-    
     entity(ex:data/output.txt)
   endBundle
 endDocument

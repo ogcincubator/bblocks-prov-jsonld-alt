@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='ASCII'?>
-<prov:document xmlns:ex="https://example.org/cwlprov/" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<prov:document xmlns:ex="https://example.org/cwlprov/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:provext="https://openprovenance.org/ns/provext#" xmlns:prov="http://www.w3.org/ns/prov#" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <prov:entity prov:id="ex:plan/main"/>
   <prov:activity prov:id="ex:activity/step1">
     <prov:startTime>2024-01-01T00:00:00+00:00</prov:startTime>

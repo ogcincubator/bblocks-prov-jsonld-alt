@@ -2,7 +2,7 @@
   "title": "Validation report for ogc.ogc-utils.prov.w3c-prov-n - W3C PROV-N",
   "bblockName": "W3C PROV-N",
   "bblockId": "ogc.ogc-utils.prov.w3c-prov-n",
-  "generated": "2026-09-17T15:39:05.794651+00:00",
+  "generated": "2026-11-30T11:32:50.535185+00:00",
   "result": true,
   "items": [
     {
@@ -14,24 +14,15 @@
         "transformId": "w3c-prov-jsonld-to-w3c-prov-n"
       },
       "result": true,
-      "sections": []
-    },
-    {
-      "source": {
-        "type": "TRANSFORM_OUTPUT",
-        "requireFail": false,
-        "filename": "build/tests/ogc-utils/prov/w3c-prov-jsonld/transforms/example_2_1.w3c-prov-jsonld-to-w3c-prov-n",
-        "url": "https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/tests/ogc-utils/prov/w3c-prov-jsonld/transforms/example_2_1.w3c-prov-jsonld-to-w3c-prov-n",
-        "transformId": "w3c-prov-jsonld-to-w3c-prov-n"
-      },
-      "result": true,
+      "hasWarnings": false,
       "sections": []
     }
   ],
   "globalErrors": {},
+  "hasWarnings": false,
   "counts": {
-    "total": 2,
-    "passed": 2,
+    "total": 1,
+    "passed": 1,
     "failed": 0
   }
 }

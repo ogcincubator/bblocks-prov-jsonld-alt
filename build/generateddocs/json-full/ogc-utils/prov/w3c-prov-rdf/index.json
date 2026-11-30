@@ -10,7 +10,7 @@
   "itemClass": "model",
   "register": "ogc-utils",
   "version": "0.1",
-  "dateOfLastChange": "2026-09-17",
+  "dateOfLastChange": "2026-09-11",
   "isProfileOf": [
     "ogc.ogc-utils.prov.w3c-prov-base"
   ],
@@ -164,7 +164,7 @@
           "transformResults": {
             "w3c-prov-rdf-to-w3c-prov-xml": {
               "success": true,
-              "sizeBytes": 2145,
+              "sizeBytes": 1015,
               "url": "https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/tests/ogc-utils/prov/w3c-prov-rdf/transforms/example_1_1.w3c-prov-rdf-to-w3c-prov-xml",
               "profilesValidation": {
                 "ogc.ogc-utils.prov.w3c-prov-xml": {
@@ -175,7 +175,7 @@
             },
             "w3c-prov-rdf-to-w3c-prov-json": {
               "success": true,
-              "sizeBytes": 1793,
+              "sizeBytes": 668,
               "url": "https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/tests/ogc-utils/prov/w3c-prov-rdf/transforms/example_1_1.w3c-prov-rdf-to-w3c-prov-json",
               "profilesValidation": {
                 "ogc.ogc-utils.prov.w3c-prov-json": {
@@ -186,7 +186,7 @@
             },
             "w3c-prov-rdf-to-w3c-prov-n": {
               "success": true,
-              "sizeBytes": 1761,
+              "sizeBytes": 501,
               "url": "https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/tests/ogc-utils/prov/w3c-prov-rdf/transforms/example_1_1.w3c-prov-rdf-to-w3c-prov-n",
               "profilesValidation": {
                 "ogc.ogc-utils.prov.w3c-prov-n": {
@@ -210,37 +210,16 @@
           "url": "https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/tests/ogc-utils/prov/w3c-prov-rdf/example_2_1.ttl",
           "transformResults": {
             "w3c-prov-rdf-to-w3c-prov-xml": {
-              "success": true,
-              "sizeBytes": 39571,
-              "url": "https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/tests/ogc-utils/prov/w3c-prov-rdf/transforms/example_2_1.w3c-prov-rdf-to-w3c-prov-xml",
-              "profilesValidation": {
-                "ogc.ogc-utils.prov.w3c-prov-xml": {
-                  "result": true,
-                  "report": "https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/tests/ogc-utils/prov/w3c-prov-rdf/transforms/ogc.ogc-utils.prov.w3c-prov-xml/_report.json"
-                }
-              }
+              "success": false,
+              "stderr": "Traceback (most recent call last):\n  File \"/tmp/tmp1zbsy13v.py\", line 253, in <module>\n    exec(_TRANSFORM_CODE, _ns)\n  File \"<transform>\", line 20, in <module>\n  File \"/github/workspace/.bblocks-sandbox/transforms/ogc.ogc-utils.prov.w3c-prov-rdf/w3c-prov-rdf-to-w3c-prov-xml/venv/lib/python3.12/site-packages/prov/model/bundle.py\", line 2252, in deserialize\n    return serializer.deserialize(stream, **args)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/github/workspace/.bblocks-sandbox/transforms/ogc.ogc-utils.prov.w3c-prov-rdf/w3c-prov-rdf-to-w3c-prov-xml/venv/lib/python3.12/site-packages/prov/serializers/provrdf.py\", line 535, in deserialize\n    self.decode_document(\n  File \"/github/workspace/.bblocks-sandbox/transforms/ogc.ogc-utils.prov.w3c-prov-rdf/w3c-prov-rdf-to-w3c-prov-xml/venv/lib/python3.12/site-packages/prov/serializers/provrdf.py\", line 1491, in decode_document\n    self._decode_graphs(content, document, relation_mapper, predicate_mapper)\n  File \"/github/workspace/.bblocks-sandbox/transforms/ogc.ogc-utils.prov.w3c-prov-rdf/w3c-prov-rdf-to-w3c-prov-xml/venv/lib/python3.12/site-packages/prov/serializers/provrdf.py\", line 1510, in _decode_graphs\n    self.decode_container(\n  File \"/github/workspace/.bblocks-sandbox/transforms/ogc.ogc-utils.prov.w3c-prov-rdf/w3c-prov-rdf-to-w3c-prov-xml/venv/lib/python3.12/site-packages/prov/serializers/provrdf.py\", line 1586, in decode_container\n    self._decode_type_triples(graph, state)\n  File \"/github/workspace/.bblocks-sandbox/transforms/ogc.ogc-utils.prov.w3c-prov-rdf/w3c-prov-rdf-to-w3c-prov-xml/venv/lib/python3.12/site-packages/prov/serializers/provrdf.py\", line 1620, in _decode_type_triples\n    or self._register_record_type(graph, stmt, subj, obj, state)\n       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/github/workspace/.bblocks-sandbox/transforms/ogc.ogc-utils.prov.w3c-prov-rdf/w3c-prov-rdf-to-w3c-prov-xml/venv/lib/python3.12/site-packages/prov/serializers/provrdf.py\", line 1659, in _register_record_type\n    _refuse_element_and_relation(subj, registered, prov_obj, obj)\n  File \"/github/workspace/.bblocks-sandbox/transforms/ogc.ogc-utils.prov.w3c-prov-rdf/w3c-prov-rdf-to-w3c-prov-xml/venv/lib/python3.12/site-packages/prov/serializers/provrdf.py\", line 2049, in _refuse_element_and_relation\n    raise ProvRDFException(\nprov.serializers.provrdf.ProvRDFException: subject 'urn:hash::sha1:_644e201526525f62152815a76a2dc773450f3dd9' is typed as both prov:Entity and prov:PrimarySource; an element and a relation cannot share an identifier\n"
             },
             "w3c-prov-rdf-to-w3c-prov-json": {
-              "success": true,
-              "sizeBytes": 30487,
-              "url": "https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/tests/ogc-utils/prov/w3c-prov-rdf/transforms/example_2_1.w3c-prov-rdf-to-w3c-prov-json",
-              "profilesValidation": {
-                "ogc.ogc-utils.prov.w3c-prov-json": {
-                  "result": true,
-                  "report": "https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/tests/ogc-utils/prov/w3c-prov-rdf/transforms/ogc.ogc-utils.prov.w3c-prov-json/_report.json"
-                }
-              }
+              "success": false,
+              "stderr": "Traceback (most recent call last):\n  File \"/tmp/tmp2_dvjhba.py\", line 253, in <module>\n    exec(_TRANSFORM_CODE, _ns)\n  File \"<transform>\", line 11, in <module>\n  File \"/github/workspace/.bblocks-sandbox/transforms/ogc.ogc-utils.prov.w3c-prov-rdf/w3c-prov-rdf-to-w3c-prov-json/venv/lib/python3.12/site-packages/prov/model/bundle.py\", line 2252, in deserialize\n    return serializer.deserialize(stream, **args)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/github/workspace/.bblocks-sandbox/transforms/ogc.ogc-utils.prov.w3c-prov-rdf/w3c-prov-rdf-to-w3c-prov-json/venv/lib/python3.12/site-packages/prov/serializers/provrdf.py\", line 535, in deserialize\n    self.decode_document(\n  File \"/github/workspace/.bblocks-sandbox/transforms/ogc.ogc-utils.prov.w3c-prov-rdf/w3c-prov-rdf-to-w3c-prov-json/venv/lib/python3.12/site-packages/prov/serializers/provrdf.py\", line 1491, in decode_document\n    self._decode_graphs(content, document, relation_mapper, predicate_mapper)\n  File \"/github/workspace/.bblocks-sandbox/transforms/ogc.ogc-utils.prov.w3c-prov-rdf/w3c-prov-rdf-to-w3c-prov-json/venv/lib/python3.12/site-packages/prov/serializers/provrdf.py\", line 1510, in _decode_graphs\n    self.decode_container(\n  File \"/github/workspace/.bblocks-sandbox/transforms/ogc.ogc-utils.prov.w3c-prov-rdf/w3c-prov-rdf-to-w3c-prov-json/venv/lib/python3.12/site-packages/prov/serializers/provrdf.py\", line 1586, in decode_container\n    self._decode_type_triples(graph, state)\n  File \"/github/workspace/.bblocks-sandbox/transforms/ogc.ogc-utils.prov.w3c-prov-rdf/w3c-prov-rdf-to-w3c-prov-json/venv/lib/python3.12/site-packages/prov/serializers/provrdf.py\", line 1620, in _decode_type_triples\n    or self._register_record_type(graph, stmt, subj, obj, state)\n       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/github/workspace/.bblocks-sandbox/transforms/ogc.ogc-utils.prov.w3c-prov-rdf/w3c-prov-rdf-to-w3c-prov-json/venv/lib/python3.12/site-packages/prov/serializers/provrdf.py\", line 1659, in _register_record_type\n    _refuse_element_and_relation(subj, registered, prov_obj, obj)\n  File \"/github/workspace/.bblocks-sandbox/transforms/ogc.ogc-utils.prov.w3c-prov-rdf/w3c-prov-rdf-to-w3c-prov-json/venv/lib/python3.12/site-packages/prov/serializers/provrdf.py\", line 2049, in _refuse_element_and_relation\n    raise ProvRDFException(\nprov.serializers.provrdf.ProvRDFException: subject 'urn:hash::sha1:_644e201526525f62152815a76a2dc773450f3dd9' is typed as both prov:Entity and prov:PrimarySource; an element and a relation cannot share an identifier\n"
             },
             "w3c-prov-rdf-to-w3c-prov-n": {
-              "success": true,
-              "sizeBytes": 22880,
-              "url": "https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/tests/ogc-utils/prov/w3c-prov-rdf/transforms/example_2_1.w3c-prov-rdf-to-w3c-prov-n",
-              "profilesValidation": {
-                "ogc.ogc-utils.prov.w3c-prov-n": {
-                  "result": true,
-                  "report": "https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/tests/ogc-utils/prov/w3c-prov-rdf/transforms/ogc.ogc-utils.prov.w3c-prov-n/_report.json"
-                }
-              }
+              "success": false,
+              "stderr": "Traceback (most recent call last):\n  File \"/tmp/tmph81utvgy.py\", line 253, in <module>\n    exec(_TRANSFORM_CODE, _ns)\n  File \"<transform>\", line 13, in <module>\n  File \"/github/workspace/.bblocks-sandbox/transforms/ogc.ogc-utils.prov.w3c-prov-rdf/w3c-prov-rdf-to-w3c-prov-n/venv/lib/python3.12/site-packages/prov/model/bundle.py\", line 2252, in deserialize\n    return serializer.deserialize(stream, **args)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/github/workspace/.bblocks-sandbox/transforms/ogc.ogc-utils.prov.w3c-prov-rdf/w3c-prov-rdf-to-w3c-prov-n/venv/lib/python3.12/site-packages/prov/serializers/provrdf.py\", line 535, in deserialize\n    self.decode_document(\n  File \"/github/workspace/.bblocks-sandbox/transforms/ogc.ogc-utils.prov.w3c-prov-rdf/w3c-prov-rdf-to-w3c-prov-n/venv/lib/python3.12/site-packages/prov/serializers/provrdf.py\", line 1491, in decode_document\n    self._decode_graphs(content, document, relation_mapper, predicate_mapper)\n  File \"/github/workspace/.bblocks-sandbox/transforms/ogc.ogc-utils.prov.w3c-prov-rdf/w3c-prov-rdf-to-w3c-prov-n/venv/lib/python3.12/site-packages/prov/serializers/provrdf.py\", line 1510, in _decode_graphs\n    self.decode_container(\n  File \"/github/workspace/.bblocks-sandbox/transforms/ogc.ogc-utils.prov.w3c-prov-rdf/w3c-prov-rdf-to-w3c-prov-n/venv/lib/python3.12/site-packages/prov/serializers/provrdf.py\", line 1586, in decode_container\n    self._decode_type_triples(graph, state)\n  File \"/github/workspace/.bblocks-sandbox/transforms/ogc.ogc-utils.prov.w3c-prov-rdf/w3c-prov-rdf-to-w3c-prov-n/venv/lib/python3.12/site-packages/prov/serializers/provrdf.py\", line 1620, in _decode_type_triples\n    or self._register_record_type(graph, stmt, subj, obj, state)\n       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/github/workspace/.bblocks-sandbox/transforms/ogc.ogc-utils.prov.w3c-prov-rdf/w3c-prov-rdf-to-w3c-prov-n/venv/lib/python3.12/site-packages/prov/serializers/provrdf.py\", line 1659, in _register_record_type\n    _refuse_element_and_relation(subj, registered, prov_obj, obj)\n  File \"/github/workspace/.bblocks-sandbox/transforms/ogc.ogc-utils.prov.w3c-prov-rdf/w3c-prov-rdf-to-w3c-prov-n/venv/lib/python3.12/site-packages/prov/serializers/provrdf.py\", line 2049, in _refuse_element_and_relation\n    raise ProvRDFException(\nprov.serializers.provrdf.ProvRDFException: subject 'urn:hash::sha1:_644e201526525f62152815a76a2dc773450f3dd9' is typed as both prov:Entity and prov:PrimarySource; an element and a relation cannot share an identifier\n"
             }
           },
           "sizeBytes": 22372,

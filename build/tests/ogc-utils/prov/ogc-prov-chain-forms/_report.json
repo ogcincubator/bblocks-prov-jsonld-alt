@@ -2,7 +2,7 @@
   "title": "Validation report for ogc.ogc-utils.prov.ogc-prov-chain-forms - OGC PROV Chain: Array \u21c4 Object Conversion",
   "bblockName": "OGC PROV Chain: Array \u21c4 Object Conversion",
   "bblockId": "ogc.ogc-utils.prov.ogc-prov-chain-forms",
-  "generated": "2026-09-17T15:38:35.438820+00:00",
+  "generated": "2026-11-30T11:32:11.702739+00:00",
   "result": true,
   "items": [
     {
@@ -16,6 +16,7 @@
         "language": "application/json"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -40,6 +41,7 @@
         "language": "application/json"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -55,6 +57,7 @@
     }
   ],
   "globalErrors": {},
+  "hasWarnings": false,
   "counts": {
     "total": 2,
     "passed": 2,

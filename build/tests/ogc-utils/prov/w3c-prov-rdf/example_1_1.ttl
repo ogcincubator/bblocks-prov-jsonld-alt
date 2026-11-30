@@ -16,4 +16,3 @@
 
 <https://example.org/cwlprov/engine/cwltool> a prov:Agent,
         prov:SoftwareAgent .
-

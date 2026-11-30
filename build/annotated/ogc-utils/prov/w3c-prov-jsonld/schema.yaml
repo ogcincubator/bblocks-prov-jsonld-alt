@@ -7,6 +7,9 @@ definitions:
     $id: '#/definitions/QualifiedName'
     type: string
     title: The QualifiedName Schema
+    $comment: 'A qualified name is expected to follow the PROV-N syntax of QUALIFIED_NAME
+      (https://www.w3.org/TR/prov-n/#prod-QUALIFIED_NAME); this schema does not enforce
+      it: the pattern only separates an optional prefix.'
     default: ''
     pattern: (^[A-Za-z0-9_]+:)?(.*)$
   QualifiedName+:
@@ -41,14 +44,37 @@ definitions:
       '@language':
         type: string
     additionalProperties: false
+  node_reference:
+    type: object
+    required:
+    - '@id'
+    properties:
+      '@id':
+        $ref: '#/definitions/QualifiedName'
+    additionalProperties: false
   ArrayOfValues:
     $id: '#/definitions/ArrayOfValues'
+    description: 'Values under a key the context coerces to @id (type, location, role):
+      a bare string is a qualified name.'
     type: array
     items:
       anyOf:
       - $ref: '#/definitions/QualifiedName'
       - $ref: '#/definitions/typed_value'
       - $ref: '#/definitions/lang_string'
+      - $ref: '#/definitions/node_reference'
+  ArrayOfStringValues:
+    $id: '#/definitions/ArrayOfStringValues'
+    description: 'Values under a key the context does not coerce to @id (extension
+      properties, value): a bare string is a string; a qualified name is written {"@id":
+      ...}.'
+    type: array
+    items:
+      anyOf:
+      - type: string
+      - $ref: '#/definitions/typed_value'
+      - $ref: '#/definitions/lang_string'
+      - $ref: '#/definitions/node_reference'
   ArrayOfLabelValues:
     $id: '#/definitions/ArrayOfLabelValues'
     type: array
@@ -96,7 +122,7 @@ definitions:
     - '@id'
     properties:
       '@type':
-        pattern: Entity
+        pattern: ^Entity$
       '@id':
         $ref: '#/definitions/QualifiedName'
       type:
@@ -104,7 +130,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/1999/02/22-rdf-syntax-ns#type
         x-jsonld-type: '@id'
       value:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
       location:
         $ref: '#/definitions/ArrayOfValues'
         x-jsonld-id: http://www.w3.org/ns/prov#atLocation
@@ -114,7 +140,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Agent:
     type: object
@@ -123,7 +149,7 @@ definitions:
     - '@id'
     properties:
       '@type':
-        pattern: Agent
+        pattern: ^Agent$
       '@id':
         $ref: '#/definitions/QualifiedName'
       type:
@@ -139,7 +165,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Activity:
     type: object
@@ -148,7 +174,7 @@ definitions:
     - '@id'
     properties:
       '@type':
-        pattern: Activity
+        pattern: ^Activity$
       '@id':
         $ref: '#/definitions/QualifiedName'
       startTime:
@@ -168,7 +194,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Usage:
     type: object
@@ -176,7 +202,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Usage
+        pattern: ^Usage$
       '@id':
         $ref: '#/definitions/QualifiedName'
       entity:
@@ -206,7 +232,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Generation:
     type: object
@@ -214,7 +240,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Generation
+        pattern: ^Generation$
       '@id':
         $ref: '#/definitions/QualifiedName'
       entity:
@@ -244,7 +270,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Invalidation:
     type: object
@@ -252,7 +278,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Invalidation
+        pattern: ^Invalidation$
       '@id':
         $ref: '#/definitions/QualifiedName'
       entity:
@@ -282,7 +308,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Start:
     type: object
@@ -290,7 +316,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Start
+        pattern: ^Start$
       '@id':
         $ref: '#/definitions/QualifiedName'
       activity:
@@ -320,7 +346,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:End:
     type: object
@@ -328,7 +354,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: End
+        pattern: ^End$
       '@id':
         $ref: '#/definitions/QualifiedName'
       activity:
@@ -358,7 +384,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Attribution:
     type: object
@@ -366,7 +392,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Attribution
+        pattern: ^Attribution$
       '@id':
         $ref: '#/definitions/QualifiedName'
       entity:
@@ -386,7 +412,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Association:
     type: object
@@ -394,7 +420,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Association
+        pattern: ^Association$
       '@id':
         $ref: '#/definitions/QualifiedName'
       activity:
@@ -420,7 +446,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Delegation:
     type: object
@@ -428,7 +454,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Delegation
+        pattern: ^Delegation$
       '@id':
         $ref: '#/definitions/QualifiedName'
       delegate:
@@ -448,7 +474,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Derivation:
     type: object
@@ -456,7 +482,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Derivation
+        pattern: ^Derivation$
       '@id':
         $ref: '#/definitions/QualifiedName'
       activity:
@@ -480,7 +506,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Alternate:
     type: object
@@ -488,7 +514,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Alternate
+        pattern: ^Alternate$
       '@id':
         $ref: '#/definitions/QualifiedName'
       alternate1:
@@ -504,7 +530,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Specialization:
     type: object
@@ -512,7 +538,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Specialization
+        pattern: ^Specialization$
       '@id':
         $ref: '#/definitions/QualifiedName'
       generalEntity:
@@ -528,7 +554,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Membership:
     type: object
@@ -536,7 +562,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Membership
+        pattern: ^Membership$
       '@id':
         $ref: '#/definitions/QualifiedName'
       entity:
@@ -554,7 +580,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Influence:
     type: object
@@ -562,7 +588,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Influence
+        pattern: ^Influence$
       '@id':
         $ref: '#/definitions/QualifiedName'
       influencer:
@@ -578,7 +604,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Communication:
     type: object
@@ -586,7 +612,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Communication
+        pattern: ^Communication$
       '@id':
         $ref: '#/definitions/QualifiedName'
       informant:
@@ -602,7 +628,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Bundle:
     type: object
@@ -613,7 +639,7 @@ definitions:
     - '@context'
     properties:
       '@type':
-        pattern: Bundle
+        pattern: ^Bundle$
       '@id':
         $ref: '#/definitions/QualifiedName'
       '@context':
@@ -630,7 +656,7 @@ definitions:
     - '@graph'
     properties:
       '@type':
-        pattern: Document
+        pattern: ^Document$
       '@context':
         $ref: '#/definitions/Context'
       '@graph':
@@ -833,3 +859,8 @@ x-jsonld-prefixes:
   rdfs: http://www.w3.org/2000/01/rdf-schema#
   xsd: http://www.w3.org/2001/XMLSchema#
   provext: https://openprovenance.org/ns/provext#
+x-bblocks-metadata:
+  itemIdentifier: ogc.ogc-utils.prov.w3c-prov-jsonld
+  register: https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/register.json
+  version: '0.1'
+  dateOfLastChange: '2026-09-11'

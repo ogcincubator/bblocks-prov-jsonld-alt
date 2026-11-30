@@ -37,14 +37,14 @@ id:_0aebe062-805e-4853-9d80-dbc5107a8bdb a prov:Entity ;
             prov:activity id:_53f5a04e-b531-466d-81be-62c34a1431ba ;
             prov:atTime "2026-01-15T16:46:11.414795"^^xsd:dateTime ;
             prov:hadRole wf:main_primary_doubleOutput ] ;
-    prov:value 3.14159e+00 .
+    prov:value "3.14159"^^xsd:double .
 
 id:_5a1aa540-dfb8-46d5-8391-0b59b865747f a prov:Entity ;
     prov:qualifiedGeneration [ a prov:Generation ;
             prov:activity id:_53f5a04e-b531-466d-81be-62c34a1431ba ;
             prov:atTime "2026-01-15T16:46:11.414795"^^xsd:dateTime ;
             prov:hadRole wf:main_primary_measureOutput ] ;
-    prov:value 1.03e+01 .
+    prov:value "10.3"^^xsd:double .
 
 id:_79e5fa0b-4998-46da-bbe8-920533c7940b a wfprov:Artifact,
         prov:Collection,
@@ -124,7 +124,7 @@ id:_056f6ec9-f5ca-4630-8b6e-171ea0fe8f3f a prov:Entity ;
     prov:value "4"^^xsd:int .
 
 id:_0df32fa2-e262-458f-b1df-5e749c1b19f4 a prov:Entity ;
-    prov:value 3.14159e+00 .
+    prov:value "3.14159"^^xsd:double .
 
 id:_109d6043-7fad-428f-a563-a99a4ebd6dda a wf4ever:File,
         wfprov:Artifact,
@@ -265,7 +265,7 @@ id:c8dbab29-6641-40d9-b5c1-626872f5337d a prov:Entity ;
     prov:value "5"^^xsd:int .
 
 id:cb4c5d07-5b7e-435f-882c-afe14e061f4b a prov:Entity ;
-    prov:value 1.03e+01 .
+    prov:value "10.3"^^xsd:double .
 
 id:d4ac4ab8-25a3-4412-82b6-07b92da98795 a wf4ever:File,
         wfprov:Artifact,
@@ -278,7 +278,7 @@ id:f0020803-854b-4bd3-a70a-f6317d3a6524 a wf4ever:File,
     prov:specializationOf data:fb3b7d0ef0d175962d9a89b97cc16921cf2983eb .
 
 id:f01a7e80-f451-4047-93c0-587666a9847a a prov:Entity ;
-    prov:value 3.14159e+00 .
+    prov:value "3.14159"^^xsd:double .
 
 id:f30572d8-60e4-4221-80a7-cb76e1007e9a a prov:Entity ;
     prov:value "2"^^xsd:int .
@@ -299,7 +299,7 @@ id:fbb085ae-d3ad-4639-a448-b01188f1ce9f a wf4ever:File,
     cwlprov:nameroot "GetFeature" .
 
 id:fc017dcf-09ec-4cbf-81ac-741b5a61b482 a prov:Entity ;
-    prov:value 1.03e+01 .
+    prov:value "10.3"^^xsd:double .
 
 data:_0cf60d40470fde378076afacf5812f961208a018 a wfprov:Artifact,
         prov:Entity ;

@@ -9,6 +9,7 @@
       "$id": "#/definitions/QualifiedName",
       "type": "string",
       "title": "The QualifiedName Schema",
+      "$comment": "A qualified name is expected to follow the PROV-N syntax of QUALIFIED_NAME (https://www.w3.org/TR/prov-n/#prod-QUALIFIED_NAME); this schema does not enforce it: the pattern only separates an optional prefix.",
       "default": "",
       "pattern": "(^[A-Za-z0-9_]+:)?(.*)$"
     },
@@ -63,8 +64,21 @@
       },
       "additionalProperties": false
     },
+    "node_reference": {
+      "type": "object",
+      "required": [
+        "@id"
+      ],
+      "properties": {
+        "@id": {
+          "$ref": "#/definitions/QualifiedName"
+        }
+      },
+      "additionalProperties": false
+    },
     "ArrayOfValues": {
       "$id": "#/definitions/ArrayOfValues",
+      "description": "Values under a key the context coerces to @id (type, location, role): a bare string is a qualified name.",
       "type": "array",
       "items": {
         "anyOf": [
@@ -76,6 +90,30 @@
           },
           {
             "$ref": "#/definitions/lang_string"
+          },
+          {
+            "$ref": "#/definitions/node_reference"
+          }
+        ]
+      }
+    },
+    "ArrayOfStringValues": {
+      "$id": "#/definitions/ArrayOfStringValues",
+      "description": "Values under a key the context does not coerce to @id (extension properties, value): a bare string is a string; a qualified name is written {\"@id\": ...}.",
+      "type": "array",
+      "items": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "$ref": "#/definitions/typed_value"
+          },
+          {
+            "$ref": "#/definitions/lang_string"
+          },
+          {
+            "$ref": "#/definitions/node_reference"
           }
         ]
       }
@@ -180,7 +218,7 @@
       ],
       "properties": {
         "@type": {
-          "pattern": "Entity"
+          "pattern": "^Entity$"
         },
         "@id": {
           "$ref": "#/definitions/QualifiedName"
@@ -191,7 +229,7 @@
           "x-jsonld-type": "@id"
         },
         "value": {
-          "$ref": "#/definitions/ArrayOfValues"
+          "$ref": "#/definitions/ArrayOfStringValues"
         },
         "location": {
           "$ref": "#/definitions/ArrayOfValues",
@@ -205,7 +243,7 @@
       },
       "patternProperties": {
         "^[A-Za-z0-9_]+:(.*)$": {
-          "$ref": "#/definitions/ArrayOfValues"
+          "$ref": "#/definitions/ArrayOfStringValues"
         }
       },
       "additionalProperties": false
@@ -218,7 +256,7 @@
       ],
       "properties": {
         "@type": {
-          "pattern": "Agent"
+          "pattern": "^Agent$"
         },
         "@id": {
           "$ref": "#/definitions/QualifiedName"
@@ -240,7 +278,7 @@
       },
       "patternProperties": {
         "^[A-Za-z0-9_]+:(.*)$": {
-          "$ref": "#/definitions/ArrayOfValues"
+          "$ref": "#/definitions/ArrayOfStringValues"
         }
       },
       "additionalProperties": false
@@ -253,7 +291,7 @@
       ],
       "properties": {
         "@type": {
-          "pattern": "Activity"
+          "pattern": "^Activity$"
         },
         "@id": {
           "$ref": "#/definitions/QualifiedName"
@@ -281,7 +319,7 @@
       },
       "patternProperties": {
         "^[A-Za-z0-9_]+:(.*)$": {
-          "$ref": "#/definitions/ArrayOfValues"
+          "$ref": "#/definitions/ArrayOfStringValues"
         }
       },
       "additionalProperties": false
@@ -293,7 +331,7 @@
       ],
       "properties": {
         "@type": {
-          "pattern": "Usage"
+          "pattern": "^Usage$"
         },
         "@id": {
           "$ref": "#/definitions/QualifiedName"
@@ -333,7 +371,7 @@
       },
       "patternProperties": {
         "^[A-Za-z0-9_]+:(.*)$": {
-          "$ref": "#/definitions/ArrayOfValues"
+          "$ref": "#/definitions/ArrayOfStringValues"
         }
       },
       "additionalProperties": false
@@ -345,7 +383,7 @@
       ],
       "properties": {
         "@type": {
-          "pattern": "Generation"
+          "pattern": "^Generation$"
         },
         "@id": {
           "$ref": "#/definitions/QualifiedName"
@@ -385,7 +423,7 @@
       },
       "patternProperties": {
         "^[A-Za-z0-9_]+:(.*)$": {
-          "$ref": "#/definitions/ArrayOfValues"
+          "$ref": "#/definitions/ArrayOfStringValues"
         }
       },
       "additionalProperties": false
@@ -397,7 +435,7 @@
       ],
       "properties": {
         "@type": {
-          "pattern": "Invalidation"
+          "pattern": "^Invalidation$"
         },
         "@id": {
           "$ref": "#/definitions/QualifiedName"
@@ -437,7 +475,7 @@
       },
       "patternProperties": {
         "^[A-Za-z0-9_]+:(.*)$": {
-          "$ref": "#/definitions/ArrayOfValues"
+          "$ref": "#/definitions/ArrayOfStringValues"
         }
       },
       "additionalProperties": false
@@ -449,7 +487,7 @@
       ],
       "properties": {
         "@type": {
-          "pattern": "Start"
+          "pattern": "^Start$"
         },
         "@id": {
           "$ref": "#/definitions/QualifiedName"
@@ -490,7 +528,7 @@
       },
       "patternProperties": {
         "^[A-Za-z0-9_]+:(.*)$": {
-          "$ref": "#/definitions/ArrayOfValues"
+          "$ref": "#/definitions/ArrayOfStringValues"
         }
       },
       "additionalProperties": false
@@ -502,7 +540,7 @@
       ],
       "properties": {
         "@type": {
-          "pattern": "End"
+          "pattern": "^End$"
         },
         "@id": {
           "$ref": "#/definitions/QualifiedName"
@@ -543,7 +581,7 @@
       },
       "patternProperties": {
         "^[A-Za-z0-9_]+:(.*)$": {
-          "$ref": "#/definitions/ArrayOfValues"
+          "$ref": "#/definitions/ArrayOfStringValues"
         }
       },
       "additionalProperties": false
@@ -555,7 +593,7 @@
       ],
       "properties": {
         "@type": {
-          "pattern": "Attribution"
+          "pattern": "^Attribution$"
         },
         "@id": {
           "$ref": "#/definitions/QualifiedName"
@@ -582,7 +620,7 @@
       },
       "patternProperties": {
         "^[A-Za-z0-9_]+:(.*)$": {
-          "$ref": "#/definitions/ArrayOfValues"
+          "$ref": "#/definitions/ArrayOfStringValues"
         }
       },
       "additionalProperties": false
@@ -594,7 +632,7 @@
       ],
       "properties": {
         "@type": {
-          "pattern": "Association"
+          "pattern": "^Association$"
         },
         "@id": {
           "$ref": "#/definitions/QualifiedName"
@@ -629,7 +667,7 @@
       },
       "patternProperties": {
         "^[A-Za-z0-9_]+:(.*)$": {
-          "$ref": "#/definitions/ArrayOfValues"
+          "$ref": "#/definitions/ArrayOfStringValues"
         }
       },
       "additionalProperties": false
@@ -641,7 +679,7 @@
       ],
       "properties": {
         "@type": {
-          "pattern": "Delegation"
+          "pattern": "^Delegation$"
         },
         "@id": {
           "$ref": "#/definitions/QualifiedName"
@@ -669,7 +707,7 @@
       },
       "patternProperties": {
         "^[A-Za-z0-9_]+:(.*)$": {
-          "$ref": "#/definitions/ArrayOfValues"
+          "$ref": "#/definitions/ArrayOfStringValues"
         }
       },
       "additionalProperties": false
@@ -681,7 +719,7 @@
       ],
       "properties": {
         "@type": {
-          "pattern": "Derivation"
+          "pattern": "^Derivation$"
         },
         "@id": {
           "$ref": "#/definitions/QualifiedName"
@@ -715,7 +753,7 @@
       },
       "patternProperties": {
         "^[A-Za-z0-9_]+:(.*)$": {
-          "$ref": "#/definitions/ArrayOfValues"
+          "$ref": "#/definitions/ArrayOfStringValues"
         }
       },
       "additionalProperties": false
@@ -727,7 +765,7 @@
       ],
       "properties": {
         "@type": {
-          "pattern": "Alternate"
+          "pattern": "^Alternate$"
         },
         "@id": {
           "$ref": "#/definitions/QualifiedName"
@@ -750,7 +788,7 @@
       },
       "patternProperties": {
         "^[A-Za-z0-9_]+:(.*)$": {
-          "$ref": "#/definitions/ArrayOfValues"
+          "$ref": "#/definitions/ArrayOfStringValues"
         }
       },
       "additionalProperties": false
@@ -762,7 +800,7 @@
       ],
       "properties": {
         "@type": {
-          "pattern": "Specialization"
+          "pattern": "^Specialization$"
         },
         "@id": {
           "$ref": "#/definitions/QualifiedName"
@@ -785,7 +823,7 @@
       },
       "patternProperties": {
         "^[A-Za-z0-9_]+:(.*)$": {
-          "$ref": "#/definitions/ArrayOfValues"
+          "$ref": "#/definitions/ArrayOfStringValues"
         }
       },
       "additionalProperties": false
@@ -797,7 +835,7 @@
       ],
       "properties": {
         "@type": {
-          "pattern": "Membership"
+          "pattern": "^Membership$"
         },
         "@id": {
           "$ref": "#/definitions/QualifiedName"
@@ -822,7 +860,7 @@
       },
       "patternProperties": {
         "^[A-Za-z0-9_]+:(.*)$": {
-          "$ref": "#/definitions/ArrayOfValues"
+          "$ref": "#/definitions/ArrayOfStringValues"
         }
       },
       "additionalProperties": false
@@ -834,7 +872,7 @@
       ],
       "properties": {
         "@type": {
-          "pattern": "Influence"
+          "pattern": "^Influence$"
         },
         "@id": {
           "$ref": "#/definitions/QualifiedName"
@@ -857,7 +895,7 @@
       },
       "patternProperties": {
         "^[A-Za-z0-9_]+:(.*)$": {
-          "$ref": "#/definitions/ArrayOfValues"
+          "$ref": "#/definitions/ArrayOfStringValues"
         }
       },
       "additionalProperties": false
@@ -869,7 +907,7 @@
       ],
       "properties": {
         "@type": {
-          "pattern": "Communication"
+          "pattern": "^Communication$"
         },
         "@id": {
           "$ref": "#/definitions/QualifiedName"
@@ -892,7 +930,7 @@
       },
       "patternProperties": {
         "^[A-Za-z0-9_]+:(.*)$": {
-          "$ref": "#/definitions/ArrayOfValues"
+          "$ref": "#/definitions/ArrayOfStringValues"
         }
       },
       "additionalProperties": false
@@ -907,7 +945,7 @@
       ],
       "properties": {
         "@type": {
-          "pattern": "Bundle"
+          "pattern": "^Bundle$"
         },
         "@id": {
           "$ref": "#/definitions/QualifiedName"
@@ -932,7 +970,7 @@
       ],
       "properties": {
         "@type": {
-          "pattern": "Document"
+          "pattern": "^Document$"
         },
         "@context": {
           "$ref": "#/definitions/Context"
@@ -1220,5 +1258,11 @@
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
     "xsd": "http://www.w3.org/2001/XMLSchema#",
     "provext": "https://openprovenance.org/ns/provext#"
+  },
+  "x-bblocks-metadata": {
+    "itemIdentifier": "ogc.ogc-utils.prov.w3c-prov-jsonld",
+    "register": "https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/register.json",
+    "version": "0.1",
+    "dateOfLastChange": "2026-09-11"
   }
 }

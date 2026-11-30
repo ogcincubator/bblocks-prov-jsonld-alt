@@ -2,10 +2,11 @@
   "title": "Validation report for ogc.ogc-utils.prov.w3c-prov-base - W3C PROV Representation Base",
   "bblockName": "W3C PROV Representation Base",
   "bblockId": "ogc.ogc-utils.prov.w3c-prov-base",
-  "generated": "2026-09-17T15:38:35.513437+00:00",
+  "generated": "2026-11-30T11:32:11.721428+00:00",
   "result": true,
   "items": [],
   "globalErrors": {},
+  "hasWarnings": false,
   "counts": {
     "total": 0,
     "passed": 0,

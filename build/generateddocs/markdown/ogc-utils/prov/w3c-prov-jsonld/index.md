@@ -1895,17 +1895,17 @@ id:_79e5fa0b-4998-46da-bbe8-920533c7940b a wfprov:Artifact,
             prov:atTime "2026-01-15T16:46:11.414795"^^xsd:dateTime ;
             prov:hadRole wf:main_primary_arrayOutput ] ;
     provext:qualifiedMembership [ a provext:Membership ;
-            provext:member id:_9718f0ee-b250-4d33-a6df-4b8ad72bf150 ],
-        [ a provext:Membership ;
             provext:member id:b557ccae-b5e3-43ce-bc06-f39d3e12f67f ],
         [ a provext:Membership ;
-            provext:member id:c8dbab29-6641-40d9-b5c1-626872f5337d ],
-        [ a provext:Membership ;
-            provext:member id:_6a99e0ba-c671-4471-aa33-4cc523e0f428 ],
+            provext:member id:f55d0d44-4cb4-4cd2-a336-7bac9e265583 ],
         [ a provext:Membership ;
             provext:member id:_64c45605-d8a9-4a56-929d-47dcad5543f1 ],
         [ a provext:Membership ;
-            provext:member id:f55d0d44-4cb4-4cd2-a336-7bac9e265583 ] .
+            provext:member id:_9718f0ee-b250-4d33-a6df-4b8ad72bf150 ],
+        [ a provext:Membership ;
+            provext:member id:c8dbab29-6641-40d9-b5c1-626872f5337d ],
+        [ a provext:Membership ;
+            provext:member id:_6a99e0ba-c671-4471-aa33-4cc523e0f428 ] .
 
 id:_96f693e2-3eac-4a04-8887-7285b7605f49 a wfprov:Artifact,
         prov:Collection,
@@ -2023,17 +2023,17 @@ id:_541c0738-ac5c-4a35-b592-a3cbc87246f1 a wfprov:Artifact,
         prov:Collection,
         prov:Entity ;
     provext:qualifiedMembership [ a provext:Membership ;
-            provext:member id:_2a95bd87-116b-42f4-8525-428de8743778 ],
+            provext:member id:bde07acc-95a9-46f6-be09-6467fa7bd8b8 ],
+        [ a provext:Membership ;
+            provext:member id:a1aa3cbf-8435-4f94-aeb6-110922551843 ],
         [ a provext:Membership ;
             provext:member id:f30572d8-60e4-4221-80a7-cb76e1007e9a ],
         [ a provext:Membership ;
-            provext:member id:_5226c081-e3dc-4963-987b-92142bd75102 ],
+            provext:member id:_2a95bd87-116b-42f4-8525-428de8743778 ],
         [ a provext:Membership ;
             provext:member id:_6d234b31-69fb-4949-b096-924f234097a1 ],
         [ a provext:Membership ;
-            provext:member id:bde07acc-95a9-46f6-be09-6467fa7bd8b8 ],
-        [ a provext:Membership ;
-            provext:member id:a1aa3cbf-8435-4f94-aeb6-110922551843 ] .
+            provext:member id:_5226c081-e3dc-4963-987b-92142bd75102 ] .
 
 id:_54f9b9d5-641c-4e66-8c9d-c65f2ad0be63 a wf4ever:File,
         wfprov:Artifact,
@@ -2115,25 +2115,25 @@ id:c14eb1fb-b860-4cfb-ba2c-c9f2f4f5d4e5 a wfprov:Artifact,
         prov:Collection,
         prov:Entity ;
     provext:qualifiedMembership [ a provext:Membership ;
-            provext:member id:ef9384d4-880f-4398-9e10-1bce1d54e51e ],
+            provext:member id:_043749d9-938e-4aa4-b5ae-12fc699dbcc9 ],
         [ a provext:Membership ;
-            provext:member id:_043749d9-938e-4aa4-b5ae-12fc699dbcc9 ] .
+            provext:member id:ef9384d4-880f-4398-9e10-1bce1d54e51e ] .
 
 id:c68b1b94-7f88-4cda-87da-f5e68beabe42 a wfprov:Artifact,
         prov:Collection,
         prov:Entity ;
     provext:qualifiedMembership [ a provext:Membership ;
-            provext:member id:a45ad975-3387-4b7c-ac1c-a268c65927d1 ],
+            provext:member id:b4c63361-5926-4b48-be43-df94727a79da ],
         [ a provext:Membership ;
             provext:member id:_5e4614e1-101d-4be2-8b66-24f770b3435f ],
+        [ a provext:Membership ;
+            provext:member id:a19d9289-ab50-4d85-a241-4ef9a0e36deb ],
         [ a provext:Membership ;
             provext:member id:_056f6ec9-f5ca-4630-8b6e-171ea0fe8f3f ],
         [ a provext:Membership ;
             provext:member id:a68017f5-e2f6-441c-b4ad-cf94dec801d7 ],
         [ a provext:Membership ;
-            provext:member id:b4c63361-5926-4b48-be43-df94727a79da ],
-        [ a provext:Membership ;
-            provext:member id:a19d9289-ab50-4d85-a241-4ef9a0e36deb ] .
+            provext:member id:a45ad975-3387-4b7c-ac1c-a268c65927d1 ] .
 
 id:c790f3f7-ac11-4d13-9c71-4d68c73ed040 a wf4ever:File,
         wfprov:Artifact,
@@ -2336,73 +2336,17 @@ id:_53f5a04e-b531-466d-81be-62c34a1431ba a wfdesc:ProcessRun,
             prov:entity id:f01a7e80-f451-4047-93c0-587666a9847a ;
             prov:hadRole wf:main_doubleInput ],
         [ a prov:Usage ;
-            prov:atTime "2026-01-15T16:46:11.401124"^^xsd:dateTime ;
-            prov:entity id:c14eb1fb-b860-4cfb-ba2c-c9f2f4f5d4e5 ;
-            prov:hadRole wf:main_EchoProcess_imagesInput ],
-        [ a prov:Usage ;
-            prov:atTime "2026-01-15T16:46:11.105949"^^xsd:dateTime ;
-            prov:entity data:_0cf60d40470fde378076afacf5812f961208a018 ;
-            prov:hadRole wf:main_EchoProcess_stringInput ],
-        [ a prov:Usage ;
             prov:atTime "2026-01-15T16:46:11.106625"^^xsd:dateTime ;
             prov:entity data:_9ddf13e345a6b6376bc2fa817bd4b749f4cfae72 ;
             prov:hadRole wf:main_EchoProcess_dateInput ],
-        [ a prov:Usage ;
-            prov:atTime "2026-01-15T16:46:10.808789"^^xsd:dateTime ;
-            prov:entity data:_9ddf13e345a6b6376bc2fa817bd4b749f4cfae72 ;
-            prov:hadRole wf:main_dateInput ],
-        [ a prov:Usage ;
-            prov:atTime "2026-01-15T16:46:11.109174"^^xsd:dateTime ;
-            prov:entity id:_160a1cd9-6384-4828-b627-a02e478365fb ;
-            prov:hadRole wf:main_EchoProcess_boundingBoxInput ],
-        [ a prov:Usage ;
-            prov:atTime "2026-01-15T16:46:10.807817"^^xsd:dateTime ;
-            prov:entity data:_0cf60d40470fde378076afacf5812f961208a018 ;
-            prov:hadRole wf:main_stringInput ],
-        [ a prov:Usage ;
-            prov:atTime "2026-01-15T16:46:11.101847"^^xsd:dateTime ;
-            prov:entity id:_54f9b9d5-641c-4e66-8c9d-c65f2ad0be63 ;
-            prov:hadRole wf:main_featureCollectionInput ],
-        [ a prov:Usage ;
-            prov:atTime "2026-01-15T16:46:10.807975"^^xsd:dateTime ;
-            prov:entity id:cb4c5d07-5b7e-435f-882c-afe14e061f4b ;
-            prov:hadRole wf:main_measureInput ],
-        [ a prov:Usage ;
-            prov:atTime "2026-01-15T16:46:11.106052"^^xsd:dateTime ;
-            prov:entity id:fc017dcf-09ec-4cbf-81ac-741b5a61b482 ;
-            prov:hadRole wf:main_EchoProcess_measureInput ],
-        [ a prov:Usage ;
-            prov:atTime "2026-01-15T16:46:11.100961"^^xsd:dateTime ;
-            prov:entity id:_88e9a099-e5d4-45f9-8402-c8082168a6f0 ;
-            prov:hadRole wf:main_imagesInput ],
         [ a prov:Usage ;
             prov:atTime "2026-01-15T16:46:10.809545"^^xsd:dateTime ;
             prov:entity id:c68b1b94-7f88-4cda-87da-f5e68beabe42 ;
             prov:hadRole wf:main_arrayInput ],
         [ a prov:Usage ;
-            prov:atTime "2026-01-15T16:46:10.812817"^^xsd:dateTime ;
-            prov:entity id:_8edd155f-17b1-48d6-ae93-bad0390c9ef3 ;
-            prov:hadRole wf:main_geometryInput ],
-        [ a prov:Usage ;
-            prov:atTime "2026-01-15T16:46:11.108679"^^xsd:dateTime ;
-            prov:entity id:_1b6185c0-b83d-431b-a2ba-7c2b026b1823 ;
-            prov:hadRole wf:main_EchoProcess_geometryInput ],
-        [ a prov:Usage ;
-            prov:atTime "2026-01-15T16:46:11.107097"^^xsd:dateTime ;
-            prov:entity id:_541c0738-ac5c-4a35-b592-a3cbc87246f1 ;
-            prov:hadRole wf:main_EchoProcess_arrayInput ],
-        [ a prov:Usage ;
-            prov:atTime "2026-01-15T16:46:10.813646"^^xsd:dateTime ;
-            prov:entity id:d4ac4ab8-25a3-4412-82b6-07b92da98795 ;
-            prov:hadRole wf:main_boundingBoxInput ],
-        [ a prov:Usage ;
-            prov:atTime "2026-01-15T16:46:11.106731"^^xsd:dateTime ;
-            prov:entity id:_0df32fa2-e262-458f-b1df-5e749c1b19f4 ;
-            prov:hadRole wf:main_EchoProcess_doubleInput ],
-        [ a prov:Usage ;
-            prov:atTime "2026-01-15T16:46:11.401851"^^xsd:dateTime ;
-            prov:entity id:fbb085ae-d3ad-4639-a448-b01188f1ce9f ;
-            prov:hadRole wf:main_EchoProcess_featureCollectionInput ],
+            prov:atTime "2026-01-15T16:46:10.807817"^^xsd:dateTime ;
+            prov:entity data:_0cf60d40470fde378076afacf5812f961208a018 ;
+            prov:hadRole wf:main_stringInput ],
         [ a prov:Usage ;
             prov:atTime "2026-01-15T16:46:11.107662"^^xsd:dateTime ;
             prov:entity id:_109d6043-7fad-428f-a563-a99a4ebd6dda ;
@@ -2410,7 +2354,63 @@ id:_53f5a04e-b531-466d-81be-62c34a1431ba a wfdesc:ProcessRun,
         [ a prov:Usage ;
             prov:atTime "2026-01-15T16:46:10.810650"^^xsd:dateTime ;
             prov:entity id:_5f78096f-fce2-49b1-aa6d-941927d15dcc ;
-            prov:hadRole wf:main_complexObjectInput ] ;
+            prov:hadRole wf:main_complexObjectInput ],
+        [ a prov:Usage ;
+            prov:atTime "2026-01-15T16:46:11.101847"^^xsd:dateTime ;
+            prov:entity id:_54f9b9d5-641c-4e66-8c9d-c65f2ad0be63 ;
+            prov:hadRole wf:main_featureCollectionInput ],
+        [ a prov:Usage ;
+            prov:atTime "2026-01-15T16:46:11.106052"^^xsd:dateTime ;
+            prov:entity id:fc017dcf-09ec-4cbf-81ac-741b5a61b482 ;
+            prov:hadRole wf:main_EchoProcess_measureInput ],
+        [ a prov:Usage ;
+            prov:atTime "2026-01-15T16:46:11.109174"^^xsd:dateTime ;
+            prov:entity id:_160a1cd9-6384-4828-b627-a02e478365fb ;
+            prov:hadRole wf:main_EchoProcess_boundingBoxInput ],
+        [ a prov:Usage ;
+            prov:atTime "2026-01-15T16:46:11.108679"^^xsd:dateTime ;
+            prov:entity id:_1b6185c0-b83d-431b-a2ba-7c2b026b1823 ;
+            prov:hadRole wf:main_EchoProcess_geometryInput ],
+        [ a prov:Usage ;
+            prov:atTime "2026-01-15T16:46:11.401124"^^xsd:dateTime ;
+            prov:entity id:c14eb1fb-b860-4cfb-ba2c-c9f2f4f5d4e5 ;
+            prov:hadRole wf:main_EchoProcess_imagesInput ],
+        [ a prov:Usage ;
+            prov:atTime "2026-01-15T16:46:11.401851"^^xsd:dateTime ;
+            prov:entity id:fbb085ae-d3ad-4639-a448-b01188f1ce9f ;
+            prov:hadRole wf:main_EchoProcess_featureCollectionInput ],
+        [ a prov:Usage ;
+            prov:atTime "2026-01-15T16:46:11.107097"^^xsd:dateTime ;
+            prov:entity id:_541c0738-ac5c-4a35-b592-a3cbc87246f1 ;
+            prov:hadRole wf:main_EchoProcess_arrayInput ],
+        [ a prov:Usage ;
+            prov:atTime "2026-01-15T16:46:10.808789"^^xsd:dateTime ;
+            prov:entity data:_9ddf13e345a6b6376bc2fa817bd4b749f4cfae72 ;
+            prov:hadRole wf:main_dateInput ],
+        [ a prov:Usage ;
+            prov:atTime "2026-01-15T16:46:10.813646"^^xsd:dateTime ;
+            prov:entity id:d4ac4ab8-25a3-4412-82b6-07b92da98795 ;
+            prov:hadRole wf:main_boundingBoxInput ],
+        [ a prov:Usage ;
+            prov:atTime "2026-01-15T16:46:11.100961"^^xsd:dateTime ;
+            prov:entity id:_88e9a099-e5d4-45f9-8402-c8082168a6f0 ;
+            prov:hadRole wf:main_imagesInput ],
+        [ a prov:Usage ;
+            prov:atTime "2026-01-15T16:46:11.106731"^^xsd:dateTime ;
+            prov:entity id:_0df32fa2-e262-458f-b1df-5e749c1b19f4 ;
+            prov:hadRole wf:main_EchoProcess_doubleInput ],
+        [ a prov:Usage ;
+            prov:atTime "2026-01-15T16:46:10.807975"^^xsd:dateTime ;
+            prov:entity id:cb4c5d07-5b7e-435f-882c-afe14e061f4b ;
+            prov:hadRole wf:main_measureInput ],
+        [ a prov:Usage ;
+            prov:atTime "2026-01-15T16:46:11.105949"^^xsd:dateTime ;
+            prov:entity data:_0cf60d40470fde378076afacf5812f961208a018 ;
+            prov:hadRole wf:main_EchoProcess_stringInput ],
+        [ a prov:Usage ;
+            prov:atTime "2026-01-15T16:46:10.812817"^^xsd:dateTime ;
+            prov:entity id:_8edd155f-17b1-48d6-ae93-bad0390c9ef3 ;
+            prov:hadRole wf:main_geometryInput ] ;
     prov:startedAtTime "2026-01-15T16:46:10.775907"^^xsd:dateTime .
 
 
@@ -2428,6 +2428,9 @@ definitions:
     $id: '#/definitions/QualifiedName'
     type: string
     title: The QualifiedName Schema
+    $comment: 'A qualified name is expected to follow the PROV-N syntax of QUALIFIED_NAME
+      (https://www.w3.org/TR/prov-n/#prod-QUALIFIED_NAME); this schema does not enforce
+      it: the pattern only separates an optional prefix.'
     default: ''
     pattern: (^[A-Za-z0-9_]+:)?(.*)$
   QualifiedName+:
@@ -2462,14 +2465,37 @@ definitions:
       '@language':
         type: string
     additionalProperties: false
+  node_reference:
+    type: object
+    required:
+    - '@id'
+    properties:
+      '@id':
+        $ref: '#/definitions/QualifiedName'
+    additionalProperties: false
   ArrayOfValues:
     $id: '#/definitions/ArrayOfValues'
+    description: 'Values under a key the context coerces to @id (type, location, role):
+      a bare string is a qualified name.'
     type: array
     items:
       anyOf:
       - $ref: '#/definitions/QualifiedName'
       - $ref: '#/definitions/typed_value'
       - $ref: '#/definitions/lang_string'
+      - $ref: '#/definitions/node_reference'
+  ArrayOfStringValues:
+    $id: '#/definitions/ArrayOfStringValues'
+    description: 'Values under a key the context does not coerce to @id (extension
+      properties, value): a bare string is a string; a qualified name is written {"@id":
+      ...}.'
+    type: array
+    items:
+      anyOf:
+      - type: string
+      - $ref: '#/definitions/typed_value'
+      - $ref: '#/definitions/lang_string'
+      - $ref: '#/definitions/node_reference'
   ArrayOfLabelValues:
     $id: '#/definitions/ArrayOfLabelValues'
     type: array
@@ -2517,7 +2543,7 @@ definitions:
     - '@id'
     properties:
       '@type':
-        pattern: Entity
+        pattern: ^Entity$
       '@id':
         $ref: '#/definitions/QualifiedName'
       type:
@@ -2525,7 +2551,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/1999/02/22-rdf-syntax-ns#type
         x-jsonld-type: '@id'
       value:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
       location:
         $ref: '#/definitions/ArrayOfValues'
         x-jsonld-id: http://www.w3.org/ns/prov#atLocation
@@ -2535,7 +2561,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Agent:
     type: object
@@ -2544,7 +2570,7 @@ definitions:
     - '@id'
     properties:
       '@type':
-        pattern: Agent
+        pattern: ^Agent$
       '@id':
         $ref: '#/definitions/QualifiedName'
       type:
@@ -2560,7 +2586,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Activity:
     type: object
@@ -2569,7 +2595,7 @@ definitions:
     - '@id'
     properties:
       '@type':
-        pattern: Activity
+        pattern: ^Activity$
       '@id':
         $ref: '#/definitions/QualifiedName'
       startTime:
@@ -2589,7 +2615,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Usage:
     type: object
@@ -2597,7 +2623,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Usage
+        pattern: ^Usage$
       '@id':
         $ref: '#/definitions/QualifiedName'
       entity:
@@ -2627,7 +2653,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Generation:
     type: object
@@ -2635,7 +2661,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Generation
+        pattern: ^Generation$
       '@id':
         $ref: '#/definitions/QualifiedName'
       entity:
@@ -2665,7 +2691,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Invalidation:
     type: object
@@ -2673,7 +2699,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Invalidation
+        pattern: ^Invalidation$
       '@id':
         $ref: '#/definitions/QualifiedName'
       entity:
@@ -2703,7 +2729,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Start:
     type: object
@@ -2711,7 +2737,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Start
+        pattern: ^Start$
       '@id':
         $ref: '#/definitions/QualifiedName'
       activity:
@@ -2741,7 +2767,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:End:
     type: object
@@ -2749,7 +2775,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: End
+        pattern: ^End$
       '@id':
         $ref: '#/definitions/QualifiedName'
       activity:
@@ -2779,7 +2805,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Attribution:
     type: object
@@ -2787,7 +2813,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Attribution
+        pattern: ^Attribution$
       '@id':
         $ref: '#/definitions/QualifiedName'
       entity:
@@ -2807,7 +2833,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Association:
     type: object
@@ -2815,7 +2841,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Association
+        pattern: ^Association$
       '@id':
         $ref: '#/definitions/QualifiedName'
       activity:
@@ -2841,7 +2867,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Delegation:
     type: object
@@ -2849,7 +2875,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Delegation
+        pattern: ^Delegation$
       '@id':
         $ref: '#/definitions/QualifiedName'
       delegate:
@@ -2869,7 +2895,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Derivation:
     type: object
@@ -2877,7 +2903,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Derivation
+        pattern: ^Derivation$
       '@id':
         $ref: '#/definitions/QualifiedName'
       activity:
@@ -2901,7 +2927,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Alternate:
     type: object
@@ -2909,7 +2935,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Alternate
+        pattern: ^Alternate$
       '@id':
         $ref: '#/definitions/QualifiedName'
       alternate1:
@@ -2925,7 +2951,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Specialization:
     type: object
@@ -2933,7 +2959,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Specialization
+        pattern: ^Specialization$
       '@id':
         $ref: '#/definitions/QualifiedName'
       generalEntity:
@@ -2949,7 +2975,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Membership:
     type: object
@@ -2957,7 +2983,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Membership
+        pattern: ^Membership$
       '@id':
         $ref: '#/definitions/QualifiedName'
       entity:
@@ -2975,7 +3001,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Influence:
     type: object
@@ -2983,7 +3009,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Influence
+        pattern: ^Influence$
       '@id':
         $ref: '#/definitions/QualifiedName'
       influencer:
@@ -2999,7 +3025,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Communication:
     type: object
@@ -3007,7 +3033,7 @@ definitions:
     - '@type'
     properties:
       '@type':
-        pattern: Communication
+        pattern: ^Communication$
       '@id':
         $ref: '#/definitions/QualifiedName'
       informant:
@@ -3023,7 +3049,7 @@ definitions:
         x-jsonld-id: http://www.w3.org/2000/01/rdf-schema#label
     patternProperties:
       ^[A-Za-z0-9_]+:(.*)$:
-        $ref: '#/definitions/ArrayOfValues'
+        $ref: '#/definitions/ArrayOfStringValues'
     additionalProperties: false
   prov:Bundle:
     type: object
@@ -3034,7 +3060,7 @@ definitions:
     - '@context'
     properties:
       '@type':
-        pattern: Bundle
+        pattern: ^Bundle$
       '@id':
         $ref: '#/definitions/QualifiedName'
       '@context':
@@ -3051,7 +3077,7 @@ definitions:
     - '@graph'
     properties:
       '@type':
-        pattern: Document
+        pattern: ^Document$
       '@context':
         $ref: '#/definitions/Context'
       '@graph':
@@ -3254,6 +3280,11 @@ x-jsonld-prefixes:
   rdfs: http://www.w3.org/2000/01/rdf-schema#
   xsd: http://www.w3.org/2001/XMLSchema#
   provext: https://openprovenance.org/ns/provext#
+x-bblocks-metadata:
+  itemIdentifier: ogc.ogc-utils.prov.w3c-prov-jsonld
+  register: https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/register.json
+  version: '0.1'
+  dateOfLastChange: '2026-09-11'
 
 ```
 

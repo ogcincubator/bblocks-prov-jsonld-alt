@@ -10,7 +10,7 @@
   "itemClass": "model",
   "register": "ogc-utils",
   "version": "0.1",
-  "dateOfLastChange": "2026-09-17",
+  "dateOfLastChange": "2026-09-11",
   "isProfileOf": [
     "ogc.ogc-utils.prov.w3c-prov-base"
   ],
@@ -263,7 +263,7 @@
             },
             "w3c-prov-xml-to-w3c-prov-n": {
               "success": true,
-              "sizeBytes": 22833,
+              "sizeBytes": 24668,
               "url": "https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/tests/ogc-utils/prov/w3c-prov-xml/transforms/example_2_1.w3c-prov-xml-to-w3c-prov-n",
               "profilesValidation": {
                 "ogc.ogc-utils.prov.w3c-prov-n": {

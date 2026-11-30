@@ -2,7 +2,7 @@
   "title": "Validation report for ogc.ogc-utils.prov.w3c-prov-json - W3C PROV-JSON",
   "bblockName": "W3C PROV-JSON",
   "bblockId": "ogc.ogc-utils.prov.w3c-prov-json",
-  "generated": "2026-09-17T15:38:35.612629+00:00",
+  "generated": "2026-11-30T11:32:11.756266+00:00",
   "result": true,
   "items": [
     {
@@ -16,6 +16,7 @@
         "language": "application/json"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -52,6 +53,7 @@
         "language": "application/json"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -79,6 +81,7 @@
     }
   ],
   "globalErrors": {},
+  "hasWarnings": false,
   "counts": {
     "total": 2,
     "passed": 2,

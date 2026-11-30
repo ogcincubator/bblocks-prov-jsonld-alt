@@ -1554,6 +1554,11 @@ $defs:
       required:
       - $
       additionalProperties: false
+x-bblocks-metadata:
+  itemIdentifier: ogc.ogc-utils.prov.w3c-prov-json
+  register: https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/register.json
+  version: '0.1'
+  dateOfLastChange: '2026-09-11'
 
 ```
 
